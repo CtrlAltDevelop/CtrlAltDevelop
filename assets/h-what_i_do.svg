@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 40" width="228" height="40" role="img" aria-label="what i do">
+  <defs>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#1F6FEB"/></linearGradient>
+    <style>
+      .t { font: 700 22px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .c { animation: b 1.1s steps(1) infinite; }
+      @keyframes b { 50% { opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .c { animation: none } }
+    </style>
+  </defs>
+  <text x="114.0" y="27" text-anchor="middle" class="t"><tspan fill="#8B949E">// </tspan><tspan fill="url(#a)">what_i_do</tspan><tspan fill="#2DD4BF" class="c">_</tspan></text>
+</svg>

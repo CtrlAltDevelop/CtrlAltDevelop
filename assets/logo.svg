@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 405" width="960" height="405" role="img" aria-label="CtrlAltDevelop · Mohammad Zarif — Senior Software Engineer, Flutter · Python · Fintech. 9+ years building brokerage, exchange, and trading-automation systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 405" width="960" height="405" role="img" aria-label="CtrlAltDevelop · Mohammad Zarif — Senior Flutter &amp; Python Developer, Flutter · Python · Fintech. 9+ years building brokerage, exchange, and trading-automation systems">
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#2DD4BF"/>
@@ -43,7 +43,7 @@
       @keyframes press { 0%,12%,100% { transform: translateY(0) } 6% { transform: translateY(4px) } }
       @keyframes pulse { 0%,100% { stroke-opacity: .35 } 50% { stroke-opacity: 1 } }
       @keyframes blink { 50% { opacity: 0 } }
-      @media (prefers-reduced-motion: reduce) { .press, .pulse, .blink { animation: none } }
+      @media (prefers-reduced-motion: reduce) { .press, .pulse, .blink { animation: none } .wa, .fill { clip-path: none } .wb, .cur { display: none } }
       .t { font: 600 21px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
       .s { font: 500 16px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
       .ghost { fill: #8B949E; fill-opacity: .35; }
@@ -78,19 +78,19 @@
   </g>
 
   <!-- wordmark: types and deletes char by char, alternating -->
-  <text y="237" class="w" fill="url(#accent)" clip-path="url(#wa)"><tspan x="214 252 290 328 366 404 442">CtrlAlt</tspan><tspan x="480 518 556 594 632 670 708">Develop</tspan></text>
-  <text y="237" class="w" fill="url(#accent)" clip-path="url(#wb)"><tspan x="214 252 290 328 366 404 442 480 518">Mohammad </tspan><tspan x="556 594 632 670 708">Zarif</tspan></text>
-  <rect y="187" width="4" height="58" rx="2" fill="#2DD4BF" class="blink" x="214"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0321;0.0429;0.0536;0.0643;0.075;0.0857;0.0964;0.1071;0.1179;0.1286;0.1393;0.15;0.1607;0.1714;0.3857;0.3929;0.4;0.4071;0.4143;0.4214;0.4286;0.4357;0.4429;0.45;0.4571;0.4643;0.4714;0.4786" values="218;256;294;332;370;408;446;484;522;560;598;636;674;712;750;712;674;636;598;560;522;484;446;408;370;332;294;256;218"/>
+  <text y="237" class="w wa" fill="url(#accent)" clip-path="url(#wa)"><tspan x="214 252 290 328 366 404 442">CtrlAlt</tspan><tspan x="480 518 556 594 632 670 708">Develop</tspan></text>
+  <text y="237" class="w wb" fill="url(#accent)" clip-path="url(#wb)"><tspan x="214 252 290 328 366 404 442 480 518">Mohammad </tspan><tspan x="556 594 632 670 708">Zarif</tspan></text>
+  <rect y="187" width="4" height="58" rx="2" fill="#2DD4BF" class="blink cur" x="214"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0321;0.0429;0.0536;0.0643;0.075;0.0857;0.0964;0.1071;0.1179;0.1286;0.1393;0.15;0.1607;0.1714;0.3857;0.3929;0.4;0.4071;0.4143;0.4214;0.4286;0.4357;0.4429;0.45;0.4571;0.4643;0.4714;0.4786" values="218;256;294;332;370;408;446;484;522;560;598;636;674;712;750;712;674;636;598;560;522;484;446;408;370;332;294;256;218"/>
     <animate attributeName="visibility" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0214;0.4929" values="hidden;visible;hidden"/></rect>
-  <rect y="187" width="4" height="58" rx="2" fill="#2DD4BF" class="blink" x="214"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5321;0.5429;0.5536;0.5643;0.575;0.5857;0.5964;0.6071;0.6179;0.6286;0.6393;0.65;0.6607;0.6714;0.8857;0.8929;0.9;0.9071;0.9143;0.9214;0.9286;0.9357;0.9429;0.95;0.9571;0.9643;0.9714;0.9786" values="218;256;294;332;370;408;446;484;522;560;598;636;674;712;750;712;674;636;598;560;522;484;446;408;370;332;294;256;218"/>
+  <rect y="187" width="4" height="58" rx="2" fill="#2DD4BF" class="blink cur" x="214"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5321;0.5429;0.5536;0.5643;0.575;0.5857;0.5964;0.6071;0.6179;0.6286;0.6393;0.65;0.6607;0.6714;0.8857;0.8929;0.9;0.9071;0.9143;0.9214;0.9286;0.9357;0.9429;0.95;0.9571;0.9643;0.9714;0.9786" values="218;256;294;332;370;408;446;484;522;560;598;636;674;712;750;712;674;636;598;560;522;484;446;408;370;332;294;256;218"/>
     <animate attributeName="visibility" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5214;0.9929" values="hidden;visible;hidden"/></rect>
 
 
   <!-- typed lines: grey ghost text, filled with colour left to right -->
   <g text-anchor="middle">
-    <text x="480" y="332" class="t ghost">Senior Software Engineer — Flutter · Python · Fintech</text>
+    <text x="480" y="332" class="t ghost">Senior Flutter &amp; Python Developer — Fintech</text>
     <text x="480" y="382" class="s ghost">9+ years building brokerage, exchange, and trading-automation systems</text>
-    <text x="480" y="332" class="t" fill="url(#accent2)" clip-path="url(#t2)">Senior Software Engineer — Flutter · Python · Fintech</text>
-    <text x="480" y="382" class="s" fill="url(#accent2)" clip-path="url(#t3)">9+ years building brokerage, exchange, and trading-automation systems</text>
+    <text x="480" y="332" class="t fill" fill="url(#accent2)" clip-path="url(#t2)">Senior Flutter &amp; Python Developer — Fintech</text>
+    <text x="480" y="382" class="s fill" fill="url(#accent2)" clip-path="url(#t3)">9+ years building brokerage, exchange, and trading-automation systems</text>
   </g>
 </svg>

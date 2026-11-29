@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="Mohammad Zarif — Senior Software Engineer · Flutter · Python · Fintech. 9+ years building brokerage, exchange, and trading-automation systems" width="760"/>
+  <img src="assets/logo.svg" alt="Mohammad Zarif — Senior Flutter &amp; Python Developer · Fintech. 9+ years building brokerage, exchange, and trading-automation systems" width="760"/>
 </p>
 
 <p align="center">
@@ -14,25 +14,25 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-### 👋 Summary
+<p align="center"><img src="assets/h-summary.svg" height="40" alt="Summary"/></p>
 
 <p align="center">
   <img src="assets/summary.svg" width="100%" alt="I build financial software that moves real money — and doesn't break. Senior Flutter &amp; Python Developer at DeltaFX · 9+ years across brokerage, exchange and trading-automation systems · shipped for teams in Iran, the UAE, Germany and Turkey."/>
 </p>
 
-### 🧭 What I Do
+<p align="center"><img src="assets/h-what_i_do.svg" height="40" alt="What I Do"/></p>
 
 <p align="center">
   <img src="assets/focus.svg" width="100%" alt="What I do — Mobile: production Flutter &amp; Dart apps for trading and brokerage. Backend: Python services with Django &amp; FastAPI on PostgreSQL and Redis. Automation: trading bots and workflows that fail loudly. Leadership: code review, CI/CD, mentoring."/>
 </p>
 
-### 🧱 How I Work
+<p align="center"><img src="assets/h-how_i_work.svg" height="40" alt="How I Work"/></p>
 
 <p align="center">
   <img src="assets/principles.svg" width="100%" alt="How I work — correctness first, simple over clever, tested and observable, ownership from requirements through production."/>
 </p>
 
-### 🛠️ Tech Stack
+<p align="center"><img src="assets/h-tech_stack.svg" height="40" alt="Tech Stack"/></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
@@ -40,38 +40,28 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-### 🤝 Open Source
+<p align="center"><img src="assets/h-open_source.svg" height="40" alt="Open Source"/></p>
 
 <p align="center">
   <a href="https://hub.xerj.org/contributors/CtrlAltDevelop"><img src="assets/oss-xerj.svg" width="49%" alt="XERJ Corpus Hub — contributor"/></a>
   <a href="https://github.com/shareven/refresh_loadmore"><img src="assets/oss-refresh.svg" width="49%" alt="refresh_loadmore — contributor to the Flutter pull-to-refresh / load-more package"/></a>
 </p>
 
-### 🎓 Research
+<p align="center">
+  <a href="https://github.com/CtrlAltDevelop?tab=repositories&language=python"><img height="26" src="https://img.shields.io/badge/Python-packages-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117" alt="Python packages"/></a>
+  &nbsp;
+  <a href="https://github.com/CtrlAltDevelop?tab=repositories&language=dart"><img height="26" src="https://img.shields.io/badge/Dart_%26_Flutter-packages-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=0D1117" alt="Dart and Flutter packages"/></a>
+  &nbsp;
+  <a href="https://github.com/CtrlAltDevelop?tab=repositories"><img height="26" src="https://img.shields.io/badge/All-public_repos-2DD4BF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="All public repositories"/></a>
+</p>
+
+<p align="center"><img src="assets/h-research.svg" height="40" alt="Research"/></p>
 
 <p align="center">
   <img src="assets/research.svg" width="100%" alt="Research — authored five peer-reviewed papers on neural networks and biomedical signal analysis, a background that still shapes how I approach data, rigour, and measurement."/>
-</p>
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CtrlAltDevelop&theme=github_dark"/>
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CtrlAltDevelop&theme=github" alt="GitHub stats" height="165"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CtrlAltDevelop&theme=github_dark"/>
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CtrlAltDevelop&theme=github" alt="Top languages by commit" height="165"/>
-  </picture>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
