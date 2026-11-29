@@ -14,9 +14,9 @@
 
 ### 👋 Summary
 
-Senior engineer specialising in **financial software where correctness is non-negotiable**. I design and ship brokerage apps, exchange backends, and trading automation that handle real money — owning features end to end, from architecture and API design through release and production support.
-
-Currently **Senior Flutter & Python Developer at DeltaFX**, working across mobile, backend, and automation. Previously built trading systems for teams in Iran, the UAE, Germany, and Turkey.
+<p align="center">
+  <img src="assets/summary.svg" width="100%" alt="I build financial software that moves real money — and doesn't break. Senior Flutter &amp; Python Developer at DeltaFX · 9+ years across brokerage, exchange and trading-automation systems · shipped for teams in Iran, the UAE, Germany and Turkey."/>
+</p>
 
 ### 🧭 What I Do
 

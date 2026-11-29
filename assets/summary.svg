@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="960" height="190" role="img" aria-label="I build financial software that moves real money — and doesn't break. Senior Flutter &amp; Python Developer at DeltaFX. 9+ years across brokerage, exchange and trading-automation systems, shipped for teams in Iran, the UAE, Germany and Turkey.">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#1F6FEB"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#21262D"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <style>
+      .h { font: 700 21px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .p { font: 500 15px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; fill: #C9D1D9; }
+      .m { fill: #8B949E; }
+      .o { fill: #F0883E; }
+      .in { animation: in .7s ease-out both; }
+      @keyframes in { from { opacity: 0; transform: translateY(10px) } }
+      @media (prefers-reduced-motion: reduce) { .in { animation: none } }
+    </style>
+  </defs>
+
+  <rect x="10" y="6" width="940" height="176" rx="16" fill="url(#card)" stroke="#30363D"/>
+  <rect x="440" y="6" width="80" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <g text-anchor="middle">
+    <text x="480" y="62" class="h in" fill="url(#accent)">I build financial software that moves real money</text>
+    <text x="480" y="92" class="h in" style="animation-delay:.2s" fill="url(#accent)">— and doesn't break.</text>
+    <text x="480" y="132" class="p in" style="animation-delay:.5s">Senior Flutter &amp; Python Developer @ <tspan class="o">DeltaFX</tspan><tspan class="m"> · </tspan>9+ years</text>
+    <text x="480" y="158" class="p in" style="animation-delay:.7s">brokerage<tspan class="m"> · </tspan>exchange<tspan class="m"> · </tspan>trading automation<tspan class="m">  —  </tspan>Iran<tspan class="m"> · </tspan>UAE<tspan class="m"> · </tspan>Germany<tspan class="m"> · </tspan>Turkey</text>
+  </g>
+</svg>
