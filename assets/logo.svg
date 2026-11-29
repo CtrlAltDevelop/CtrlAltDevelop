@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 405" width="960" height="405" role="img" aria-label="CtrlAltDevelop · Mohammad Zarif — Senior Software Engineer, Flutter · Python · Fintech. 9+ years building brokerage, exchange, and trading-automation systems">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#1F6FEB"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F0883E"/>
+      <stop offset="1" stop-color="#E3B341"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#30363D"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454C56"/>
+      <stop offset=".55" stop-color="#2D333B"/>
+      <stop offset="1" stop-color="#22272E"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000" flood-opacity=".3"/>
+    </filter>
+    <clipPath id="t2"><rect x="100" y="304" height="40" width="0">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;760;760;0" keyTimes="0;0.02;0.22;0.92;1" calcMode="spline" keySplines="0 0 1 1; .45 0 .25 1; 0 0 1 1; .4 0 .6 1"/>
+    </rect></clipPath>
+    <clipPath id="t3"><rect x="100" y="356" height="40" width="0">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;760;760;0" keyTimes="0;0.24;0.46;0.92;1" calcMode="spline" keySplines="0 0 1 1; .45 0 .25 1; 0 0 1 1; .4 0 .6 1"/>
+    </rect></clipPath>
+    <clipPath id="wa"><rect x="214" y="175" height="80" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0321;0.0429;0.0536;0.0643;0.075;0.0857;0.0964;0.1071;0.1179;0.1286;0.1393;0.15;0.1607;0.1714;0.3857;0.3929;0.4;0.4071;0.4143;0.4214;0.4286;0.4357;0.4429;0.45;0.4571;0.4643;0.4714;0.4786" values="0;38;76;114;152;190;228;266;304;342;380;418;456;494;532;494;456;418;380;342;304;266;228;190;152;114;76;38;0"/></rect></clipPath>
+    <clipPath id="wb"><rect x="214" y="175" height="80" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5321;0.5429;0.5536;0.5643;0.575;0.5857;0.5964;0.6071;0.6179;0.6286;0.6393;0.65;0.6607;0.6714;0.8857;0.8929;0.9;0.9071;0.9143;0.9214;0.9286;0.9357;0.9429;0.95;0.9571;0.9643;0.9714;0.9786" values="0;38;76;114;152;190;228;266;304;342;380;418;456;494;532;494;456;418;380;342;304;266;228;190;152;114;76;38;0"/></rect></clipPath>
+    <style>
+      .k { font: 700 21px "SFMono-Regular", Menlo, Consolas, monospace; }
+      .w { font: 700 60px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .press { animation: press 3.6s ease-in-out infinite; }
+      .p2 { animation-delay: .25s } .p3 { animation-delay: .5s }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes press { 0%,12%,100% { transform: translateY(0) } 6% { transform: translateY(4px) } }
+      @keyframes pulse { 0%,100% { stroke-opacity: .35 } 50% { stroke-opacity: 1 } }
+      @keyframes blink { 50% { opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .press, .pulse, .blink { animation: none } }
+      .t { font: 600 21px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .s { font: 500 16px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .ghost { fill: #8B949E; fill-opacity: .35; }
+    </style>
+  </defs>
+
+  <!-- keys: 3D keycaps in one row, pressed in sequence -->
+  <g transform="translate(480 6) scale(1.6) translate(-480 -6)">
+  <g filter="url(#shadow)">
+    <g class="press">
+      <ellipse cx="346.0" cy="78" rx="50.0" ry="6" fill="#2DD4BF" opacity=".35" filter="url(#soft)"/>
+      <rect x="290" y="8" width="112" height="66" rx="14" fill="url(#cap)" stroke="#000" stroke-opacity=".5"/>
+      <rect x="297" y="12" width="98" height="49" rx="10" fill="url(#face)" stroke="#ffffff" stroke-opacity=".06"/>
+      <path d="M307 14 H385" stroke="#fff" stroke-opacity=".18" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="346.0" y="45" text-anchor="middle" class="k" filter="url(#glow)"><tspan fill="#2DD4BF">ctrl</tspan></text>
+    </g>
+    <g class="press p2">
+      <ellipse cx="463.0" cy="78" rx="41.0" ry="6" fill="#2DD4BF" opacity=".35" filter="url(#soft)"/>
+      <rect x="416" y="8" width="94" height="66" rx="14" fill="url(#cap)" stroke="#000" stroke-opacity=".5"/>
+      <rect x="423" y="12" width="80" height="49" rx="10" fill="url(#face)" stroke="#ffffff" stroke-opacity=".06"/>
+      <path d="M433 14 H493" stroke="#fff" stroke-opacity=".18" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="463.0" y="45" text-anchor="middle" class="k" filter="url(#glow)"><tspan fill="#2DD4BF">alt</tspan></text>
+    </g>
+    <g class="press p3">
+      <ellipse cx="597.0" cy="78" rx="67.0" ry="6" fill="#1F6FEB" opacity=".35" filter="url(#soft)"/>
+      <rect x="524" y="8" width="146" height="66" rx="14" fill="url(#cap)" stroke="#000" stroke-opacity=".5"/>
+      <rect x="531" y="12" width="132" height="49" rx="10" fill="url(#face)" stroke="url(#accent)" stroke-width="1.5" class="pulse"/>
+      <path d="M541 14 H653" stroke="#fff" stroke-opacity=".18" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="597.0" y="45" text-anchor="middle" class="k" filter="url(#glow)"><tspan fill="#58A6FF">&lt;/&gt;</tspan><tspan fill="#2DD4BF"> dev</tspan></text>
+    </g>
+  </g>
+  </g>
+
+  <!-- wordmark: types and deletes char by char, alternating -->
+  <text y="237" class="w" fill="url(#accent)" clip-path="url(#wa)"><tspan x="214 252 290 328 366 404 442">CtrlAlt</tspan><tspan x="480 518 556 594 632 670 708">Develop</tspan></text>
+  <text y="237" class="w" fill="url(#accent)" clip-path="url(#wb)"><tspan x="214 252 290 328 366 404 442 480 518">Mohammad </tspan><tspan x="556 594 632 670 708">Zarif</tspan></text>
+  <rect y="187" width="4" height="58" rx="2" fill="#2DD4BF" class="blink" x="214"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0321;0.0429;0.0536;0.0643;0.075;0.0857;0.0964;0.1071;0.1179;0.1286;0.1393;0.15;0.1607;0.1714;0.3857;0.3929;0.4;0.4071;0.4143;0.4214;0.4286;0.4357;0.4429;0.45;0.4571;0.4643;0.4714;0.4786" values="218;256;294;332;370;408;446;484;522;560;598;636;674;712;750;712;674;636;598;560;522;484;446;408;370;332;294;256;218"/>
+    <animate attributeName="visibility" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0214;0.4929" values="hidden;visible;hidden"/></rect>
+  <rect y="187" width="4" height="58" rx="2" fill="#2DD4BF" class="blink" x="214"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5321;0.5429;0.5536;0.5643;0.575;0.5857;0.5964;0.6071;0.6179;0.6286;0.6393;0.65;0.6607;0.6714;0.8857;0.8929;0.9;0.9071;0.9143;0.9214;0.9286;0.9357;0.9429;0.95;0.9571;0.9643;0.9714;0.9786" values="218;256;294;332;370;408;446;484;522;560;598;636;674;712;750;712;674;636;598;560;522;484;446;408;370;332;294;256;218"/>
+    <animate attributeName="visibility" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5214;0.9929" values="hidden;visible;hidden"/></rect>
+
+
+  <!-- typed lines: grey ghost text, filled with colour left to right -->
+  <g text-anchor="middle">
+    <text x="480" y="332" class="t ghost">Senior Software Engineer — Flutter · Python · Fintech</text>
+    <text x="480" y="382" class="s ghost">9+ years building brokerage, exchange, and trading-automation systems</text>
+    <text x="480" y="332" class="t" fill="url(#accent2)" clip-path="url(#t2)">Senior Software Engineer — Flutter · Python · Fintech</text>
+    <text x="480" y="382" class="s" fill="url(#accent2)" clip-path="url(#t3)">9+ years building brokerage, exchange, and trading-automation systems</text>
+  </g>
+</svg>
