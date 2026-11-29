@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 150" width="470" height="150" role="img" aria-label="XERJ Corpus Hub — contributor">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21262D"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+    <style>
+      .h { font: 700 20px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .p { font: 400 14px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; fill: #C9D1D9; }
+      .t { font: 600 12px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .e { font: 22px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; }
+      .in { animation: in .7s ease-out 0s both; }
+      @keyframes in { from { opacity: 0; transform: translateY(10px) } }
+      @media (prefers-reduced-motion: reduce) { .in { animation: none } }
+    </style>
+  </defs>
+  <g class="in">
+    <rect x="6" y="6" width="458" height="138" rx="16" fill="url(#card)" stroke="#30363D"/>
+    <rect x="30" y="6" width="80" height="3" rx="1.5" fill="#2DD4BF"/>
+    <text x="30" y="50" class="e">📚</text>
+    <text x="66" y="48" class="h" fill="#2DD4BF">XERJ Corpus Hub</text>
+    <rect x="339.7" y="30" width="100.3" height="24" rx="12" fill="#2DD4BF" fill-opacity=".15" stroke="#2DD4BF" stroke-opacity=".5"/>
+    <text x="389.85" y="46" text-anchor="middle" class="t" fill="#2DD4BF">contributor</text>
+    <text x="30" y="84" class="p">Contributor to the XERJ Corpus Hub</text>
+    <text x="30" y="106" class="p">open-source project.</text>
+  </g>
+</svg>

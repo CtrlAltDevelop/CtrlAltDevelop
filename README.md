@@ -8,6 +8,8 @@
   <a href="https://www.linkedin.com/in/mohammad-zarif-dev/"><img height="26" src="https://img.shields.io/badge/LinkedIn-mohammad--zarif--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/></a>
   &nbsp;
   <a href="mailto:me.CtrlAltDev@proton.me"><img height="26" src="https://img.shields.io/badge/Email-me.CtrlAltDev%40proton.me-F0883E?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
+  &nbsp;
+  <a href="https://ctrlaltdevelop.github.io/assets/Mohammad-Zarif-Resume.pdf"><img height="26" src="https://img.shields.io/badge/Resume-Download_PDF-E3B341?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0D1117" alt="Download resume (PDF)"/></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
@@ -48,12 +50,16 @@
 
 ### 🤝 Open Source
 
-- **[XERJ Corpus Hub](https://hub.xerj.org/contributors/CtrlAltDevelop)** — contributor
-- **[refresh_loadmore](https://github.com/shareven/refresh_loadmore)** — contributor to the Flutter pull-to-refresh / load-more package
+<p align="center">
+  <a href="https://hub.xerj.org/contributors/CtrlAltDevelop"><img src="assets/oss-xerj.svg" width="49%" alt="XERJ Corpus Hub — contributor"/></a>
+  <a href="https://github.com/shareven/refresh_loadmore"><img src="assets/oss-refresh.svg" width="49%" alt="refresh_loadmore — contributor to the Flutter pull-to-refresh / load-more package"/></a>
+</p>
 
 ### 🎓 Research
 
-Before moving into financial software full time, I authored **five peer-reviewed papers** on neural networks and biomedical signal analysis — a background that still shapes how I approach data, rigour, and measurement.
+<p align="center">
+  <img src="assets/research.svg" width="100%" alt="Research — authored five peer-reviewed papers on neural networks and biomedical signal analysis, a background that still shapes how I approach data, rigour, and measurement."/>
+</p>
 
 ### 📊 GitHub Activity
 
@@ -72,7 +78,7 @@ Before moving into financial software full time, I authored **five peer-reviewed
 
 <p align="center">
   <b>Hiring for a senior or lead role in Flutter, Python backend, or fintech?</b><br/>
-  <a href="mailto:me.CtrlAltDev@proton.me">me.CtrlAltDev@proton.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a>
+  <a href="mailto:me.CtrlAltDev@proton.me">me.CtrlAltDev@proton.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdevelop.github.io/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
 </p>
 
 <p align="center"><sub>Licensed under <a href="LICENSE">AGPL-3.0</a></sub></p>
