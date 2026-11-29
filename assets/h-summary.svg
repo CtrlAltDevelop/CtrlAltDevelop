@@ -8,5 +8,5 @@
       @media (prefers-reduced-motion: reduce) { .c { animation: none } }
     </style>
   </defs>
-  <text x="101.0" y="27" text-anchor="middle" class="t"><tspan fill="#8B949E">// </tspan><tspan fill="url(#a)">summary</tspan><tspan fill="#2DD4BF" class="c">_</tspan></text>
+  <text x="2" y="27" text-anchor="start" class="t"><tspan fill="#8B949E">// </tspan><tspan fill="url(#a)">summary</tspan><tspan fill="#2DD4BF" class="c">_</tspan></text>
 </svg>
