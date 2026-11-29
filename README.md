@@ -27,8 +27,8 @@
 <p><img src="assets/h-collaborations.svg" height="26" alt="Collaborations"/></p>
 
 <p align="center">
-  <a href="https://hub.xerj.org/contributors/CtrlAltDevelop"><img src="assets/oss-xerj.svg" width="49%" alt="XERJ Corpus Hub — contributor"/></a>
-  <a href="https://github.com/shareven/refresh_loadmore"><img src="assets/oss-refresh.svg" width="49%" alt="refresh_loadmore — contributor to the Flutter pull-to-refresh / load-more package"/></a>
+  <a href="https://hub.xerj.org/contributors/CtrlAltDevelop"><img src="assets/oss-xerj.svg" width="38%" alt="XERJ Corpus Hub — contributor"/></a>
+  <a href="https://github.com/shareven/refresh_loadmore"><img src="assets/oss-refresh.svg" width="38%" alt="refresh_loadmore — contributor to the Flutter pull-to-refresh / load-more package"/></a>
 </p>
 
 <p align="center">
