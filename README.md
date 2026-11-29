@@ -10,7 +10,7 @@
   <a href="mailto:me.CtrlAltDev@proton.me"><img height="26" src="https://img.shields.io/badge/Email-me.CtrlAltDev%40proton.me-F0883E?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ### 👋 Summary
 
@@ -20,34 +20,30 @@ Currently **Senior Flutter & Python Developer at DeltaFX**, working across mobil
 
 ### 🧭 What I Do
 
-| Area | Focus |
-|---|---|
-| **📱 Mobile** | Production Flutter &amp; Dart apps for trading and brokerage — clean architecture, state management, real-time market data, store releases |
-| **⚙️ Backend** | Python services with Django &amp; FastAPI on PostgreSQL and Redis — API design, data modelling, performance |
-| **🤖 Automation** | Trading bots and operational workflows that run unattended and fail loudly, never silently |
-| **🚀 Engineering leadership** | Code review, CI/CD with Docker &amp; GitHub Actions, mentoring, and raising the quality bar across teams |
+<p align="center">
+  <img src="assets/focus.svg" width="100%" alt="What I do — Mobile: production Flutter &amp; Dart apps for trading and brokerage. Backend: Python services with Django &amp; FastAPI on PostgreSQL and Redis. Automation: trading bots and workflows that fail loudly. Leadership: code review, CI/CD, mentoring."/>
+</p>
 
 ### 🧱 How I Work
 
-- **Correctness first** — explicit error handling, typed boundaries, no silent failures in money paths
-- **Simple over clever** — boring, readable code that the next engineer can debug at 3 a.m.
-- **Tested and observable** — automated tests and CI on every change; logs and metrics that explain production
-- **Ownership** — from requirements through release and production, I see work through
+<p align="center">
+  <img src="assets/principles.svg" width="100%" alt="How I work — correctness first, simple over clever, tested and observable, ownership from requirements through production."/>
+</p>
 
 ### 🛠️ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
 ### 🤝 Open Source
@@ -72,7 +68,7 @@ Before moving into financial software full time, I authored **five peer-reviewed
   </picture>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <p align="center">
   <b>Hiring for a senior or lead role in Flutter, Python backend, or fintech?</b><br/>

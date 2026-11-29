@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-label="What I do: Mobile, Backend, Automation, Leadership">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21262D"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity=".25"/></filter>
+    <style>
+      .h { font: 700 20px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .p { font: 400 14px "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; fill: #C9D1D9; }
+      .e { font: 22px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; }
+      .in { animation: in .7s ease-out both; }
+      @keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+      @media (prefers-reduced-motion: reduce) { .in { animation: none; opacity: 1 } }
+    </style>
+  </defs>
+  <g class="in" style="animation-delay:0.00s" filter="url(#sh)">
+    <rect x="10" y="10" width="465" height="146" rx="16" fill="url(#card)" stroke="#30363D"/>
+    <rect x="34" y="10" width="80" height="3" rx="1.5" fill="#2DD4BF"/>
+    <text x="34" y="54" class="e">📱</text>
+    <text x="70" y="52" class="h" fill="#2DD4BF">Mobile</text>
+    <text x="34" y="88" class="p">Production Flutter &amp; Dart apps for</text>
+    <text x="34" y="110" class="p">trading and brokerage — clean architecture,</text>
+    <text x="34" y="132" class="p">real-time market data, store releases</text>
+  </g>
+  <g class="in" style="animation-delay:0.15s" filter="url(#sh)">
+    <rect x="485" y="10" width="465" height="146" rx="16" fill="url(#card)" stroke="#30363D"/>
+    <rect x="509" y="10" width="80" height="3" rx="1.5" fill="#1F6FEB"/>
+    <text x="509" y="54" class="e">⚙️</text>
+    <text x="545" y="52" class="h" fill="#1F6FEB">Backend</text>
+    <text x="509" y="88" class="p">Python services with Django &amp; FastAPI</text>
+    <text x="509" y="110" class="p">on PostgreSQL and Redis — API design,</text>
+    <text x="509" y="132" class="p">data modelling, performance</text>
+  </g>
+  <g class="in" style="animation-delay:0.30s" filter="url(#sh)">
+    <rect x="10" y="170" width="465" height="146" rx="16" fill="url(#card)" stroke="#30363D"/>
+    <rect x="34" y="170" width="80" height="3" rx="1.5" fill="#F0883E"/>
+    <text x="34" y="214" class="e">🤖</text>
+    <text x="70" y="212" class="h" fill="#F0883E">Automation</text>
+    <text x="34" y="248" class="p">Trading bots and operational workflows</text>
+    <text x="34" y="270" class="p">that run unattended and fail loudly,</text>
+    <text x="34" y="292" class="p">never silently</text>
+  </g>
+  <g class="in" style="animation-delay:0.45s" filter="url(#sh)">
+    <rect x="485" y="170" width="465" height="146" rx="16" fill="url(#card)" stroke="#30363D"/>
+    <rect x="509" y="170" width="80" height="3" rx="1.5" fill="#E3B341"/>
+    <text x="509" y="214" class="e">🚀</text>
+    <text x="545" y="212" class="h" fill="#E3B341">Leadership</text>
+    <text x="509" y="248" class="p">Code review, CI/CD with Docker &amp;</text>
+    <text x="509" y="270" class="p">GitHub Actions, mentoring, and raising</text>
+    <text x="509" y="292" class="p">the quality bar across teams</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 12" width="960" height="12" role="img" aria-label="">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset=".3" stop-color="#2DD4BF"/><stop offset=".7" stop-color="#1F6FEB"/><stop offset="1" stop-color="#1F6FEB" stop-opacity="0"/></linearGradient>
+    <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="80" y="5" width="800" height="2" rx="1" fill="url(#g)"/>
+  <rect x="80" y="4" width="120" height="4" rx="2" fill="url(#shine)" opacity=".7">
+    <animate attributeName="x" values="80;760;80" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
