@@ -52,4 +52,4 @@
   <a href="mailto:me.CtrlAltDev@proton.me">me.CtrlAltDev@proton.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdevelop.github.io/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
 </p>
 
-<p align="center"><sub>Licensed under <a href="LICENSE">AGPL-3.0</a></sub></p>
+<p align="center"><sub>Licensed under <a href="LICENSE">MIT</a></sub></p>
