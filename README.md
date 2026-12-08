@@ -24,6 +24,18 @@
   <img src="assets/focus.svg" width="100%" alt="What I do — Mobile: production Flutter &amp; Dart apps for trading and brokerage. Backend: Python services with Django &amp; FastAPI on PostgreSQL and Redis. Automation: trading bots and workflows that fail loudly. Leadership: code review, CI/CD, mentoring."/>
 </p>
 
+<p><img src="assets/h-projects.svg" height="26" alt="Projects"/></p>
+
+<p align="center">
+  <a href="https://ctrlaltdevelop.github.io/business-os/"><img height="26" src="https://img.shields.io/badge/Business_OS-2DD4BF?style=for-the-badge&labelColor=0D1117" alt="Business OS project page"/></a>
+  &nbsp;
+  <a href="https://ctrlaltdevelop.github.io/btcb/"><img height="26" src="https://img.shields.io/badge/BTCB_Exchange-E3B341?style=for-the-badge&labelColor=0D1117" alt="BTCB Exchange project page"/></a>
+  &nbsp;
+  <a href="https://ctrlaltdevelop.github.io/cheshmak/"><img height="26" src="https://img.shields.io/badge/Cheshmak-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Cheshmak project page"/></a>
+  &nbsp;
+  <a href="https://ctrlaltdevelop.github.io/notes/"><img height="26" src="https://img.shields.io/badge/Engineering_notes-8B949E?style=for-the-badge&labelColor=0D1117" alt="Engineering notes"/></a>
+</p>
+
 <p><img src="assets/h-collaborations.svg" height="26" alt="Collaborations"/></p>
 
 <p align="center">
@@ -52,4 +64,4 @@
   <a href="mailto:me.CtrlAltDev@proton.me">me.CtrlAltDev@proton.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdevelop.github.io/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
 </p>
 
-<p align="center"><sub>Licensed under <a href="LICENSE">AGPL-3.0</a></sub></p>
+<p align="center"><sub>Licensed under <a href="LICENSE">MIT</a></sub></p>
