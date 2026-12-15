@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://ctrlaltdevelop.github.io"><img height="26" src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://ctrlaltdev.me"><img height="26" src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/mohammad-zarif-dev/"><img height="26" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
   <a href="mailto:me.CtrlAltDev@proton.me"><img height="26" src="https://img.shields.io/badge/Email-F0883E?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
   &nbsp;
-  <a href="https://ctrlaltdevelop.github.io/assets/Mohammad-Zarif-Resume.pdf"><img height="26" src="https://img.shields.io/badge/Resume-E3B341?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume (PDF)"/></a>
+  <a href="https://ctrlaltdev.me/assets/Mohammad-Zarif-Resume.pdf"><img height="26" src="https://img.shields.io/badge/Resume-E3B341?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume (PDF)"/></a>
 </p>
 
 <p><img src="assets/h-summary.svg" height="26" alt="Summary"/></p>
@@ -27,13 +27,13 @@
 <p><img src="assets/h-projects.svg" height="26" alt="Projects"/></p>
 
 <p align="center">
-  <a href="https://ctrlaltdevelop.github.io/business-os/"><img height="26" src="https://img.shields.io/badge/Business_OS-2DD4BF?style=for-the-badge&labelColor=0D1117" alt="Business OS project page"/></a>
+  <a href="https://ctrlaltdev.me/business-os/"><img height="26" src="https://img.shields.io/badge/Business_OS-2DD4BF?style=for-the-badge&labelColor=0D1117" alt="Business OS project page"/></a>
   &nbsp;
-  <a href="https://ctrlaltdevelop.github.io/btcb/"><img height="26" src="https://img.shields.io/badge/BTCB_Exchange-E3B341?style=for-the-badge&labelColor=0D1117" alt="BTCB Exchange project page"/></a>
+  <a href="https://ctrlaltdev.me/btcb/"><img height="26" src="https://img.shields.io/badge/BTCB_Exchange-E3B341?style=for-the-badge&labelColor=0D1117" alt="BTCB Exchange project page"/></a>
   &nbsp;
-  <a href="https://ctrlaltdevelop.github.io/cheshmak/"><img height="26" src="https://img.shields.io/badge/Cheshmak-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Cheshmak project page"/></a>
+  <a href="https://ctrlaltdev.me/cheshmak/"><img height="26" src="https://img.shields.io/badge/Cheshmak-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Cheshmak project page"/></a>
   &nbsp;
-  <a href="https://ctrlaltdevelop.github.io/notes/"><img height="26" src="https://img.shields.io/badge/Engineering_notes-8B949E?style=for-the-badge&labelColor=0D1117" alt="Engineering notes"/></a>
+  <a href="https://ctrlaltdev.me/notes/"><img height="26" src="https://img.shields.io/badge/Engineering_notes-8B949E?style=for-the-badge&labelColor=0D1117" alt="Engineering notes"/></a>
 </p>
 
 <p><img src="assets/h-collaborations.svg" height="26" alt="Collaborations"/></p>
@@ -61,7 +61,7 @@
 
 <p align="center">
   <b>Hiring for a senior or lead role in Flutter, Python backend, or fintech?</b><br/>
-  <a href="mailto:me.CtrlAltDev@proton.me">me.CtrlAltDev@proton.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdevelop.github.io/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
+  <a href="mailto:me.CtrlAltDev@proton.me">me.CtrlAltDev@proton.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdev.me/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
 </p>
 
 <p align="center"><sub>Licensed under <a href="LICENSE">MIT</a></sub></p>
