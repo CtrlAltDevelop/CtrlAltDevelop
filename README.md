@@ -7,7 +7,7 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/mohammad-zarif-dev/"><img height="26" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="mailto:me.CtrlAltDev@proton.me"><img height="26" src="https://img.shields.io/badge/Email-F0883E?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:contact@ctrlaltdev.me"><img height="26" src="https://img.shields.io/badge/Email-F0883E?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
   &nbsp;
   <a href="https://ctrlaltdev.me/assets/Mohammad-Zarif-Resume.pdf"><img height="26" src="https://img.shields.io/badge/Resume-E3B341?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume (PDF)"/></a>
 </p>
@@ -61,7 +61,7 @@
 
 <p align="center">
   <b>Hiring for a senior or lead role in Flutter, Python backend, or fintech?</b><br/>
-  <a href="mailto:me.CtrlAltDev@proton.me">me.CtrlAltDev@proton.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdev.me/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
+  <a href="mailto:contact@ctrlaltdev.me">contact@ctrlaltdev.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdev.me/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
 </p>
 
 <p align="center"><sub>Licensed under <a href="LICENSE">MIT</a></sub></p>
