@@ -64,4 +64,7 @@
   <a href="mailto:contact@ctrlaltdev.me">contact@ctrlaltdev.me</a> · <a href="https://www.linkedin.com/in/mohammad-zarif-dev/">LinkedIn</a> · <a href="https://ctrlaltdev.me/assets/Mohammad-Zarif-Resume.pdf">Resume (PDF)</a>
 </p>
 
-<p align="center"><sub>Licensed under <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <a href="https://github.com/CtrlAltDevelop/CtrlAltDevelop/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="license: MIT"/></a>
+  <a href="https://github.com/CtrlAltDevelop/CtrlAltDevelop/commits/main"><img src="https://img.shields.io/github/last-commit/CtrlAltDevelop/CtrlAltDevelop/main" alt="last commit"/></a>
+</p>
