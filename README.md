@@ -36,6 +36,12 @@
   <a href="https://ctrlaltdev.me/notes/"><img height="26" src="https://img.shields.io/badge/Engineering_notes-8B949E?style=for-the-badge&labelColor=0D1117" alt="Engineering notes"/></a>
 </p>
 
+| Project | What it does | In numbers |
+|---|---|---|
+| **[ohlcv_chart](https://github.com/CtrlAltDevelop/ohlcv_chart)** · [live demo](https://ctrlaltdev.me/ohlcv_chart/) | Trading charts drawn by Flutter itself, no WebView | 49 indicators · 29 drawing tools · 4,687 tests<br/>[![pub points](https://img.shields.io/pub/points/ohlcv_chart?style=flat-square&color=2DD4BF)](https://pub.dev/packages/ohlcv_chart/score) [![pub downloads](https://img.shields.io/pub/dm/ohlcv_chart?style=flat-square&color=1F6FEB)](https://pub.dev/packages/ohlcv_chart/score) |
+| **[ledger-service](https://ctrlaltdev.me/ledger-service/)** · [case study](https://ctrlaltdev.me/case-studies/ledger-service/) | Double-entry ledger that moves money once, even when a request arrives twice | 100 withdrawals race for a balance that covers 10, exactly 10 succeed · 179 tests |
+| **[oauth-dpop-server](https://ctrlaltdev.me/oauth-dpop-server/)** · [case study](https://ctrlaltdev.me/case-studies/oauth-dpop-server/) | OAuth 2.1 server whose tokens are useless without the client's key (RFC 9449) | 381 tests · checked against the Dart [`dpop_client`](https://github.com/CtrlAltDevelop/dpop_client) in CI |
+
 <p><img src="assets/h-collaborations.svg" height="26" alt="Collaborations"/></p>
 
 <p align="center">
